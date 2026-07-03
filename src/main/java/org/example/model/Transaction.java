@@ -11,6 +11,7 @@ public class Transaction {
     private String status;
 
     public Transaction(String transactionId,
+
                        String utrId,
                        long fromAccount,
                        long toAccount,
