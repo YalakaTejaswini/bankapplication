@@ -10,6 +10,7 @@ public class Account {
         this.accountNumber = accountNumber;
         this.customer = customer;
         this.balance = balance;
+
     }
 
     public long getAccountNumber() {

@@ -10,6 +10,7 @@ public class Customer {
         this.customerId = customerId;
         this.customerName = customerName;
         this.mobileNumber = mobileNumber;
+
     }
 
     public Customer(String accountHolderName) {
